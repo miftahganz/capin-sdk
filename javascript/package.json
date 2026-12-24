@@ -1,1 +1,31 @@
-{"description":"JavaScript client for the Capin API","engines":{"node":">=18"},"exports":"./capin.js","homepage":"https://capin.web.id","license":"Apache-2.0","main":"capin.js","name":"capin-sdk","type":"module","version":"0.1.0"}
+{
+  "description": "JavaScript client for the Capin API",
+  "engines": {
+    "node": ">=18"
+  },
+  "exports": {
+    ".": {
+      "default": "./capin.js",
+      "import": "./capin.js",
+      "types": "./capin.d.ts"
+    },
+    "./capin.js": {
+      "default": "./capin.js",
+      "import": "./capin.js",
+      "types": "./capin.d.ts"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "capin.js",
+    "capin.d.ts"
+  ],
+  "homepage": "https://capin.web.id",
+  "license": "Apache-2.0",
+  "main": "capin.js",
+  "name": "capin-sdk",
+  "sideEffects": false,
+  "type": "module",
+  "types": "capin.d.ts",
+  "version": "0.2.0"
+}

@@ -1,0 +1,1 @@
+{"autoload":{"files":["Capin.php"],"psr-4":{"Capin\\":"./"}},"description":"Capin captcha solving API client for PHP. Standard library only.","homepage":"https://capin.web.id","license":"Apache-2.0","name":"capin/capin-sdk","require":{"php":">=8.1"},"type":"library","version":"0.2.0"}
